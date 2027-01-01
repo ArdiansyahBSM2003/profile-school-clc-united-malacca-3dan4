@@ -4,9 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CLC United Malacca 3&amp;4</title>
-<style>html,body{margin:0;height:100%;overflow:hidden}iframe{border:0;width:100%;height:100%;display:block}</style>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; }
+  iframe { display: block; width: 100%; height: 100%; border: 0; }
+</style>
 </head>
 <body>
-<iframe src="https://script.google.com/macros/s/AKfycby1XbytEnXp-TAr2KRhiZmFgp_iLLW5r-nIyNMPhjEStFbkJPePAwDwGJ9Pvpm8b5u_/exec" title="Website CLC United Malacca" allow="fullscreen" allowfullscreen></iframe>
+<iframe id="web" title="Web CLC United Malacca 3&amp;4" allow="fullscreen"></iframe>
+<script>
+  // Ganti alamat ini hanya bila link /exec Anda berubah.
+  var WEB = 'https://script.google.com/macros/s/AKfycby1XbytEnXp-TAr2KRhiZmFgp_iLLW5r-nIyNMPhjEStFbkJPePAwDwGJ9Pvpm8b5u_/exec';
+  // teruskan #dasbor dan sejenisnya ke web
+  document.getElementById('web').src = WEB + location.hash;
+</script>
 </body>
-</html> 
+</html>
